@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 🚀 快速开始 | 登录、领取 API Key、CLI 接入 | [getting-started.md](/wiki/getting-started.md) |
 | 🔑 凭证 | AGY OAuth、AI Studio 登录态、凭证上传 | [credentials.md](/wiki/credentials.md) |
+| 🧩 Gemini App 反代 | `robin-` 前缀、浏览器扩展、不占每日额度 | [gemini-app.md](/wiki/gemini-app.md) |
 | 🧠 模型与配额 | 可用模型、配额规则、路由规则、gemini-4 准入、Opus 特殊配额 | [models-and-quota.md](/wiki/models-and-quota.md) |
 | 🌊 海钞与兑换中心 | 游戏货币海钞、牌价、每日兑换上限 | [sea-cash.md](/wiki/sea-cash.md) |
 | 🎨 Qwen 生图 | 限时开放、「推车」进度、临时授权 | [qwen-image.md](/wiki/qwen-image.md) |
